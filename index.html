@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan Soal IPAS dan PJOK</title>
+<style>
+:root{--bg:#f3f7f6;--fg:#34414a;--card:#fff;--mut:#74838c;--ok:#3f8c6c;--okb:#e6f4ec;--bad:#b85f5a;--badb:#fbebe9;--ac:#5b87c2;--bd:#e3e9ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10161d;--fg:#e8edf2;--card:#19212b;--mut:#9aa7b4;--ok:#5fd39b;--okb:#13392a;--bad:#ff8a80;--badb:#42201d;--ac:#7fb0ff;--bd:#2c3846}}
+:root[data-theme="dark"]{--bg:#10161d;--fg:#e8edf2;--card:#19212b;--mut:#9aa7b4;--ok:#5fd39b;--okb:#13392a;--bad:#ff8a80;--badb:#42201d;--ac:#7fb0ff;--bd:#2c3846}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.6rem;margin:.2em 0}h2{font-size:1.15rem;margin:1.6em 0 .6em}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 18px;margin:14px 0}
+.q{font-weight:600;margin:0 0 8px}
+label.o{display:block;padding:8px 12px;border:1px solid var(--bd);border-radius:12px;margin:5px 0;cursor:pointer}
+label.o:has(input:checked){border-color:var(--ac);background:color-mix(in srgb,var(--ac) 12%,transparent)}
+input[type=text],textarea,select{width:100%;padding:10px;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--bd);border-radius:8px}
+textarea{min-height:90px}
+button{font:inherit;font-weight:600;padding:11px 20px;border-radius:999px;border:0;background:var(--ac);color:#fff;cursor:pointer}
+button.s{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ok{background:var(--okb);border-color:var(--ok)}.bad{background:var(--badb);border-color:var(--bad)}
+.fb{margin-top:8px;font-size:.93rem}.fb b{color:var(--ok)}.ref{margin-top:8px;padding:8px 10px;border-left:3px solid var(--ac);font-size:.93rem;background:var(--bg)}
+.score{font-size:3rem;font-weight:700;margin:0;color:var(--ac)}
+.row{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media(max-width:480px){.row{grid-template-columns:1fr}}
+.mut{color:var(--mut);font-size:.9rem}
+@media print{button{display:none}}
+</style></head><body><main>
+<div id="app"></div>
+</main>
+<script>
+const O=(a)=>a;
+const P={
+ipas:{t:"IPAS",
+mc:[
+["Sesuatu yang dipancarkan sumber tertentu, berbentuk gelombang elektromagnetik, dan memungkinkan mata melihat benda di sekitar adalah...",["Bunyi","Cahaya","Energi","Panas"],1],
+["Pensil dalam gelas berisi air bening terlihat patah/bengkok. Fenomena ini membuktikan cahaya memiliki sifat...",["Merambat lurus","Dapat dipantulkan","Dapat dibiaskan","Dapat menembus benda bening"],2],
+["Pada gambar mata, bagian bernomor 6 (lapisan peka cahaya di belakang bola mata yang menangkap bayangan) adalah...",["Kornea","Pupil","Lensa","Retina"],3],
+["Di ruangan gelap bagian mata X melebar agar lebih banyak cahaya masuk, di tempat silau mengecil. Bagian X beserta fungsinya adalah...",["Iris, memberi warna pada mata","Pupil, mengatur jumlah cahaya yang masuk ke mata","Lensa mata, memfokuskan cahaya","Kornea, melindungi mata dari debu"],1],
+["Pak Joko sulit membaca koran pada jarak normal dan harus menjauhkannya, biasanya karena faktor usia. Gangguan dan kacamata yang membantunya adalah...",["Miopi (rabun jauh), lensa cekung","Hipermetropi (rabun dekat), lensa cekung","Presbiopi (rabun tua), lensa cembung/ganda","Silindris (astigmatisme), lensa silindris"],2],
+["Bel sekolah terdengar di dalam kelas, tetapi tidak terdengar saat dibunyikan di ruang hampa udara. Sifat bunyi yang tepat adalah...",["bunyi dapat merambat tanpa perantara","bunyi memerlukan medium untuk merambat","bunyi hanya dapat merambat melalui benda padat","bunyi dapat merambat di ruang hampa udara"],1],
+["Telinga luar menangkap bunyi, telinga tengah meneruskan getaran, telinga dalam mengubah getaran menjadi impuls saraf. Jika koklea (rumah siput) rusak, dampaknya adalah...",["Kemampuan menangkap gelombang bunyi dari lingkungan hilang seluruhnya","Getaran bunyi tidak dapat diteruskan daun telinga menuju liang telinga","Proses mengubah getaran menjadi impuls saraf terganggu sehingga pendengaran terganggu","Gendang telinga tidak dapat menangkap gelombang bunyi karena koklea rusak"],2],
+["Komponen: 1) Rumput 2) Batu 3) Kupu-kupu 4) Air 5) Pohon mangga 6) Cahaya matahari. Kelompok komponen biotik adalah...",["1, 2 dan 3","1, 3 dan 5","2, 4 dan 6","3, 4 dan 5"],1],
+["Di kolam terdapat ikan, tumbuhan air, air, batu, dan cahaya matahari. Komponen abiotiknya adalah...",["ikan, tumbuhan air, dan batu","ikan, air, dan tumbuhan air","air, batu, dan cahaya matahari","tumbuhan air, ikan, dan cahaya matahari"],2],
+["Rumput dimakan belalang, belalang dimakan katak, katak dimakan ular, ular dimangsa elang. Jika populasi katak menurun drastis, kemungkinan yang terjadi...",["Populasi belalang meningkat karena pemangsanya berkurang","Populasi rumput menurun karena dimakan katak","Populasi ular meningkat karena makanan semakin banyak","Populasi elang meningkat karena jumlah ular berkurang"],0],
+["Rantai makanan: Padi → Belalang → Katak → Ular → Elang. Pernyataan yang tepat tentang peran makhluk hidup adalah...",["Padi konsumen tingkat I, belalang produsen, katak konsumen tingkat II","Padi produsen, belalang konsumen tingkat I, katak konsumen tingkat II","Belalang produsen, katak konsumen tingkat I, ular konsumen tingkat II","Katak produsen, ular konsumen tingkat I, elang konsumen tingkat II"],1],
+["Kelinci memakan rumput, harimau memakan daging hewan lain, ayam memakan biji-bijian dan cacing. Pengelompokan berdasarkan makanannya...",["Kelinci herbivora, harimau karnivora, ayam omnivora","Kelinci karnivora, harimau herbivora, ayam omnivora","Kelinci omnivora, harimau karnivora, ayam herbivora","Kelinci herbivora, harimau omnivora, ayam karnivora"],0],
+["1) Kupu-kupu mengambil nektar, bunga terbantu penyerbukannya. 2) Benalu mengambil makanan dari pohon mangga sehingga pohon dirugikan. 3) Ikan remora mendapat sisa makanan ikan hiu, hiu tidak dirugikan maupun diuntungkan. Kesimpulan yang tepat...",["1 parasitisme, 2 mutualisme, 3 komensalisme","1 mutualisme, 2 parasitisme, 3 komensalisme","1 komensalisme, 2 mutualisme, 3 parasitisme","Ketiganya mutualisme"],1],
+["Salah satu sifat magnet adalah...",["Memiliki satu kutub saja","Memiliki dua kutub, yaitu utara dan selatan","Semua benda dapat ditarik magnet","Kutub senama saling tarik-menarik"],1],
+["Hasil uji magnet kuat: paku besi ditarik sangat kuat, aluminium ditarik sangat lemah, tembaga ditolak sangat lemah. Pengelompokan yang benar...",["paku besi paramagnetik, aluminium feromagnetik, tembaga diamagnetik","paku besi diamagnetik, aluminium paramagnetik, tembaga feromagnetik","paku besi feromagnetik, aluminium paramagnetik, tembaga diamagnetik","paku besi feromagnetik, aluminium diamagnetik, tembaga paramagnetik"],2],
+["Tiga cara membuat magnet pada gambar: 1) batang besi digosok magnet, 2) batang besi didekatkan magnet, 3) batang besi dililit kumparan berbaterai. Pernyataan yang tepat...",["1) arus listrik, 2) menggosok, 3) induksi","1) menggosok, 2) induksi, 3) arus listrik","1) dan 2) harus memakai baterai, 3) tidak","Ketiganya cara yang sama"],1],
+["1. Baterai: sumber energi listrik. 2. Kabel: menghantarkan arus listrik. 3. Lampu: menyambung dan memutus arus. 4. Sakelar: menyambung dan memutus arus. Pernyataan yang benar...",["1, 2, dan 4","1, 2, dan 3","2, 3, dan 4","1, 3, dan 4"],0],
+["Rangkaian A: tiga lampu dalam satu jalur. Rangkaian B: tiga lampu dipasang bercabang. Jika satu lampu di B dilepas, lampu lain tetap menyala. Kesimpulan...",["A paralel, B seri","A dan B sama-sama seri","A seri, B paralel","A dan B sama-sama paralel"],2],
+["Setrika: listrik menjadi panas. Televisi: listrik menjadi cahaya dan bunyi. Pompa air: listrik menjadi gerak. Rani berpendapat ketiganya memiliki perubahan energi yang sama karena memakai energi listrik. Penilaian yang tepat...",["Benar, karena semua alat memakai energi listrik","Salah, karena tiap alat mengubah energi listrik menjadi bentuk energi berbeda sesuai fungsinya","Benar, karena semua alat menghasilkan panas","Salah, karena alat elektronik tidak memakai energi listrik"],1],
+["Urutan lapisan Bumi dari paling luar ke paling dalam adalah...",["Mantel, kerak, inti dalam, inti luar","Kerak, mantel, inti luar, inti dalam","Inti luar, kerak, mantel, inti dalam","Kerak, inti dalam, mantel, inti luar"],1],
+["1) Lapisan udara yang menyelimuti bumi. 2) Lapisan air di permukaan bumi. 3) Lapisan batuan dan tanah bagian luar bumi. Istilah yang tepat berurutan...",["atmosfer, hidrosfer, litosfer","hidrosfer, atmosfer, litosfer","litosfer, hidrosfer, atmosfer","atmosfer, litosfer, hidrosfer"],0],
+["Gambar: 1 gunung, 2 sungai, 3 danau, 4 pepohonan, 5 laut. Kenampakan alam di wilayah perairan ditunjukkan nomor...",["1, 2, dan 3","1, 4, dan 5","2, 3, dan 5","1, 3, dan 4"],2],
+["Lapisan atmosfer tempat terjadinya sebagian besar peristiwa cuaca seperti hujan, angin, dan awan adalah...",["Stratosfer","Mesosfer","Termosfer","Troposfer"],3],
+["1) Air laut menguap karena panas matahari. 2) Uap air mendingin dan membentuk awan. 3) Air jatuh ke bumi sebagai hujan. 4) Tumbuhan melepaskan uap air lewat daun. Istilah yang tepat berurutan...",["kondensasi, evaporasi, transpirasi, presipitasi","evaporasi, kondensasi, presipitasi, transpirasi","presipitasi, kondensasi, evaporasi, transpirasi","transpirasi, presipitasi, kondensasi, evaporasi"],1],
+["Faktor alam yang dapat mengubah bentuk permukaan Bumi adalah...",["pembangunan gedung dan jalan","pembuangan sampah sembarangan","gempa bumi, letusan gunung api, dan erosi","penebangan pohon untuk pembangunan"],2]
+],
+fill:[
+["Gitar dipetik, pita suara bergetar, dan kentongan dipukul adalah contoh benda yang dapat menghasilkan ...",["bunyi","suara"],"bunyi"],
+["Kumpulan beberapa rantai makanan yang saling berhubungan dalam ekosistem disebut ...",["jaring"],"jaring-jaring makanan"],
+["Pada hubungan padi, tikus, belalang, katak, ular: jika populasi ular berkurang, populasi tikus dan katak kemungkinan akan ... (meningkat/menurun)",["meningkat","bertambah","naik"],"meningkat"],
+["Agar tikus terkendali tanpa merusak ekosistem, petani sebaiknya melindungi pemangsa alami tikus seperti ...",["ular","elang","burung hantu","kucing"],"ular / burung hantu / elang"],
+["Arus listrik dari baterai yang mengalir satu arah disebut arus listrik ...",["searah","dc"],"searah (DC)"],
+["Alat untuk mengambil jarum yang tercecer di antara tumpukan kain dengan mudah adalah menggunakan ...",["magnet"],"magnet"],
+["Proses perputaran air dari Bumi ke atmosfer dan kembali ke Bumi secara terus-menerus disebut ...",["siklus air","daur air"],"siklus air"],
+["Gempa bumi akibat pergeseran atau patahan lempeng Bumi disebut gempa ...",["tektonik"],"tektonik"]
+],
+essay:[
+["Sinta membersihkan telinga dengan cotton bud hingga masuk ke dalam lubang telinga dan mendengarkan musik dengan earphone volume maksimal berjam-jam. Apa yang harus dilakukan Sinta agar pendengarannya terjaga?","Tidak memasukkan cotton bud terlalu dalam ke lubang telinga (cukup bersihkan bagian luar), mengurangi volume earphone, membatasi durasi mendengarkan, dan memberi jeda istirahat untuk telinga."],
+["Bagaimana pengaruh listrik terhadap perkembangan teknologi komunikasi dan informasi? Jelaskan alasanmu!","Listrik menjadi sumber energi perangkat seperti ponsel, komputer, televisi, radio, dan jaringan internet, sehingga informasi dapat dikirim dan diterima dengan cepat dan jauh. Tanpa listrik, perangkat tersebut tidak dapat bekerja."],
+["Bandingkan perbedaan sifat cahaya pada Peristiwa A (cahaya matahari masuk lewat celah genting atau jendela kaca) dan Peristiwa B (melihat bayangan diri di cermin).","Peristiwa A: cahaya dapat menembus benda bening (kaca) dan merambat lurus melalui celah. Peristiwa B: cahaya dipantulkan oleh cermin sehingga terbentuk bayangan."],
+["a. Analisis dua dampak penebangan pohon untuk lahan perkebunan terhadap makhluk hidup dan lingkungan. b. Berikan tiga tindakan nyata menjaga keseimbangan ekosistem.","a. Hewan kehilangan habitat dan makanan sehingga populasinya turun; tanah mudah terkikis (erosi) dan berpotensi longsor atau banjir. b. Reboisasi/menanam pohon, tidak menebang hutan sembarangan, tidak berburu hewan langka, tidak membuang sampah sembarangan, menjaga kelestarian habitat."],
+["Berikan tiga tindakan menghemat listrik di rumah (berdasarkan kebiasaan keluarga Rani).","Mematikan lampu saat siang hari atau tidak dipakai; mematikan televisi saat tidak ditonton; mencabut pengisi daya dari stopkontak saat baterai penuh; memakai lampu hemat energi."],
+["Jelaskan hubungan antara penguapan (evaporasi), pembentukan awan (kondensasi), dan hujan (presipitasi) dalam siklus air.","Panas matahari menguapkan air laut menjadi uap air (evaporasi). Uap air naik, mendingin, dan berubah menjadi titik air yang membentuk awan (kondensasi). Awan yang jenuh menjatuhkan air sebagai hujan (presipitasi), lalu air kembali ke laut dan daratan. Prosesnya berulang."],
+["Jelaskan dua faktor alam yang dapat menyebabkan perubahan bentuk permukaan Bumi.","Contoh: gempa bumi (menggeser dan mematahkan lapisan batuan), letusan gunung api (membentuk gunung dan menimbun wilayah), erosi oleh air, angin, atau gletser, dan pelapukan."]
+]},
+pjok:{t:"PJOK",
+mc:[
+["Istilah sepak bola mini adalah...",["Street soccer","Mini soccer","Mini football","School football"],1],
+["Jumlah pemain dalam sepak bola mini adalah...",["4-6 pemain","5-7 pemain","6-8 pemain","7-9 pemain"],1],
+["Gerakan: 1. Menggiring bola 2. Membuang bola 3. Menendang bola 4. Menghentikan bola. Yang termasuk teknik dasar sepak bola...",["1, 2 dan 3","1, 3 dan 4","1, 2 dan 4","2, 3 dan 4"],1],
+["Menggunakan kedua telapak tangan atau satu tangan untuk menerima bola adalah pengertian dari...",["Melempar","Menggiring","Menembak","Menangkap"],3],
+["Jumlah pemain dalam permainan bola voli adalah...",["6 pemain","7 pemain","8 pemain","9 pemain"],0],
+["Usaha membendung serangan smash lawan agar tidak menghasilkan poin disebut...",["Passing","Service","Smash","Blocking"],3],
+["Manfaat bermain bulutangkis untuk kesehatan adalah...",["Meningkatkan kerja sama","Meningkatkan sosialisasi","Meningkatkan kesehatan jantung","Meningkatkan tanggung jawab"],2],
+["Pukulan servis dalam bulutangkis bertujuan sebagai...",["Permulaan permainan","Akhir dari permainan","Lamanya permainan","Menentukan kemenangan"],0],
+["Pukulan smash adalah pukulan keras dan tajam ke arah ... daerah lapangan lawan.",["Atas","Datar","Pinggir net","Bawah"],3],
+["Permainan lapangan dengan gerak dasar berlari, memukul bola dengan tongkat, menangkap dan melempar adalah...",["Futsal","Basket","Kasti","Bulutangkis"],2],
+["Permainan kasti termasuk dalam permainan...",["Bola besar","Net","Tradisional","Bola kecil"],3],
+["Bentuk lapangan kasti adalah...",["Persegi","Bundar","Segitiga","Persegi panjang"],3],
+["Sikap kuda-kuda berguna untuk memperkuat otot...",["Tangan","Kaki","Punggung","Pinggang"],1],
+["Teknik serangan yang menggunakan tangan sebagai komponennya disebut...",["Tangkisan","Sikap kuda-kuda","Pukulan","Tendangan"],2],
+["Atletik sering dianggap dasar dari semua olahraga karena...",["Melibatkan gerakan sederhana","Olahraga tertua di dunia","Melibatkan gerak dasar manusia","Dilakukan oleh individu"],2],
+["Nomor yang termasuk cabang olahraga atletik adalah...",["Renang, voli dan basket","Angkat besi, gulat dan tinju","Lari, lempar, jalan dan lompat","Senam, aerobik dan yoga"],2],
+["Pukulan permulaan dalam permainan bulutangkis adalah...",["Smash","Dropshot","Drive","Service"],3],
+["Istilah olahraga bulutangkis adalah...",["Futsal","Basketball","Badminton","Tepuk bulu"],2],
+["Pemain yang bertugas melempar bola ke pemukul dalam kasti adalah...",["Pemukul","Penjaga","Penangkap","Pelambung"],3],
+["Nomor lari jarak pendek dalam atletik biasanya menempuh jarak...",["100 - 400 meter","400 - 800 meter","1000 - 1500 meter","1000 - 2000 meter"],0]
+],
+fill:[
+["Gerakan menggiring bola (pemain menggerakkan bola dengan kaki sambil berlari) dalam sepak bola disebut ...",["dribbl","dribel","menggiring","mengiring"],"dribbling"],
+["Tendangan pertama untuk memulai permainan sepak bola dilakukan dari ...",["tengah","titik"],"titik tengah lapangan (kick-off)"],
+["Lapangan bulutangkis berbentuk ...",["persegi panjang"],"persegi panjang"],
+["Pemain yang berhasil memukul bola dan berlari mengelilingi semua base hingga kembali ke ruang bebas disebut ...",["home run","homerun","bebas","lari"],"home run"],
+["Alat pemukul bola dalam kasti biasanya terbuat dari ...",["kayu"],"kayu"],
+["Gerakan menangkis serangan lawan dengan tangan disebut ...",["tangkis"],"tangkisan"],
+["Serangan dengan kaki dalam pencak silat disebut ...",["tendang"],"tendangan"],
+["Permainan bulutangkis dimulai dengan melakukan ...",["servis","service","servise"],"service (servis)"],
+["Jumlah pemain dalam satu regu permainan kasti adalah ... orang.",["12","dua belas"],"12"],
+["Sikap pencak silat pada gambar (kaki dibuka lebar, lutut ditekuk, kedua tangan dikepal di samping pinggang) disebut ...",["kuda"],"sikap kuda-kuda"]
+],
+essay:[
+["Jelaskan tiga teknik dasar yang harus dikuasai dalam permainan sepak bola!","Menendang bola (passing dan shooting), menggiring bola (dribbling), dan menghentikan bola (stopping). Teknik lain: menyundul bola dan melempar bola ke dalam."],
+["Alat apa saja yang digunakan untuk bermain bulutangkis?","Raket, kok (shuttlecock), net, dan lapangan bulutangkis. Pelengkap: sepatu olahraga dan pakaian olahraga."],
+["Tuliskan 3 teknik dasar dalam permainan kasti!","Melempar bola, menangkap bola, dan memukul bola. Teknik lain: berlari."],
+["Sebutkan 3 nomor yang dilombakan dalam cabang olahraga atletik!","Contoh: lari (sprint, estafet, jarak jauh), lompat (jauh, tinggi, jangkit), lempar (lembing, cakram, peluru), dan jalan cepat."],
+["Mengapa sebelum berolahraga kita harus melakukan pemanasan?","Untuk menyiapkan otot, sendi, jantung, dan paru-paru sehingga tubuh siap bergerak, meningkatkan suhu tubuh dan aliran darah, serta mencegah cedera dan kram."]
+]}};
+
+const app=document.getElementById('app');let cur,k,info={};
+const norm=s=>(s||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const L='ABCD';
+
+function home(){
+app.innerHTML=`<h1>Latihan Soal</h1><p class="mut">Isi data, pilih mata pelajaran, lalu kerjakan. Nilai muncul setelah kamu menekan Kumpulkan.</p>
+<div class="card"><div class="row"><div><label for="nm"><b>Nama</b></label><input type="text" id="nm" autocomplete="name"></div>
+<div><label for="kl"><b>Kelas</b></label><input type="text" id="kl"></div></div>
+<p><label for="mp"><b>Mata pelajaran</b></label><select id="mp"><option value="ipas">IPAS (25 pilihan ganda, 8 isian, 7 uraian)</option><option value="pjok">PJOK (20 pilihan ganda, 10 isian, 5 uraian)</option></select></p>
+<button id="go">Mulai mengerjakan</button><p id="er" class="mut"></p></div>`;
+document.getElementById('go').onclick=()=>{
+const n=document.getElementById('nm').value.trim();
+if(!n){document.getElementById('er').textContent='Isi nama dulu ya.';return}
+info={n,c:document.getElementById('kl').value.trim()};start(document.getElementById('mp').value)}}
+
+function start(key){k=key;cur=P[key];let h=`<h1>${cur.t}</h1><p class="mut">${info.n}${info.c?' | Kelas '+info.c:''}</p><form id="f">`;
+h+='<h2>I. Pilihan ganda</h2>';
+cur.mc.forEach((q,i)=>{h+=`<div class="card" id="m${i}"><p class="q">${i+1}. ${q[0]}</p>`+q[1].map((o,j)=>`<label class="o"><input type="radio" name="m${i}" value="${j}"> ${L[j]}. ${o}</label>`).join('')+`<div class="fb"></div></div>`});
+h+='<h2>II. Isian singkat</h2>';
+cur.fill.forEach((q,i)=>{h+=`<div class="card" id="f${i}"><p class="q">${i+1}. ${q[0]}</p><input type="text" name="f${i}" autocomplete="off"><div class="fb"></div></div>`});
+h+='<h2>III. Uraian</h2><p class="mut">Uraian tidak dinilai otomatis. Setelah kumpulkan, bandingkan dengan jawaban acuan.</p>';
+cur.essay.forEach((q,i)=>{h+=`<div class="card"><p class="q">${i+1}. ${q[0]}</p><textarea name="e${i}"></textarea><div class="fb"></div></div>`});
+h+='<p><button type="submit">Kumpulkan dan lihat nilai</button></p></form>';
+app.innerHTML=h;window.scrollTo(0,0);
+document.getElementById('f').onsubmit=e=>{e.preventDefault();grade()}}
+
+function grade(){
+const f=document.getElementById('f');let ok=0,total=cur.mc.length+cur.fill.length,mcOk=0,fOk=0;
+cur.mc.forEach((q,i)=>{const c=document.getElementById('m'+i),v=f.elements['m'+i].value;const good=v!==''&&+v===q[2];
+if(good){ok++;mcOk++}c.classList.add(good?'ok':'bad');
+c.querySelector('.fb').innerHTML=good?'<b>Benar.</b>':`${v===''?'Tidak dijawab.':'Kurang tepat.'} Jawaban benar: <b>${L[q[2]]}. ${q[1][q[2]]}</b>`});
+cur.fill.forEach((q,i)=>{const c=document.getElementById('f'+i),v=norm(f.elements['f'+i].value);const good=v!==''&&q[1].some(w=>v.includes(w));
+if(good){ok++;fOk++}c.classList.add(good?'ok':'bad');
+c.querySelector('.fb').innerHTML=good?'<b>Benar.</b>':`${v===''?'Tidak dijawab.':'Belum cocok.'} Jawaban acuan: <b>${q[2]}</b>`});
+const ta=f.querySelectorAll('textarea');cur.essay.forEach((q,i)=>{ta[i].closest('.card').querySelector('.fb').innerHTML=`<div class="ref"><b>Jawaban acuan:</b> ${q[1]}</div>`});
+[...f.elements].forEach(e=>{if(e.tagName!=='BUTTON')e.disabled=true});
+const nilai=Math.round(ok/total*100);
+const box=document.createElement('div');box.className='card';
+box.innerHTML=`<p class="mut">Nilai otomatis (pilihan ganda dan isian)</p><p class="score">${nilai}</p>
+<p>${info.n}${info.c?', kelas '+info.c:''} | ${cur.t}<br>Pilihan ganda: ${mcOk}/${cur.mc.length} | Isian: ${fOk}/${cur.fill.length}<br>Uraian: nilai sendiri dengan jawaban acuan di bawah tiap soal.</p>
+<button id="pr">Cetak atau simpan PDF</button> <button class="s" id="ul">Kerjakan lagi</button>`;
+app.insertBefore(box,app.firstChild);
+document.getElementById('pr').onclick=()=>print();document.getElementById('ul').onclick=home;
+window.scrollTo(0,0)}
+home();
+</script></body></html>
+
